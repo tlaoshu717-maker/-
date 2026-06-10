@@ -1,0 +1,6 @@
+{
+  "name": "Food Management App",
+  "description": "A modern minimalist food inventory tracking, shelf life monitoring, and recipe application with fridge visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
